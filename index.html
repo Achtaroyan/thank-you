@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <!-- Tag penting di bawah ini yang bikin websitenya otomatis nge-fit di layar HP -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Thank You ✨</title>
+    <style>
+        /* --- KODE CSS (DESAIN) --- */
+        
+        /* Base Dark Mode */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0d0e15; /* Warna latar belakang gelap malam */
+            color: #e2e8f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh; /* Menggunakan min-height agar fleksibel jika teks panjang */
+            margin: 0;
+            padding: 40px 20px; /* Jarak aman atas bawah dan pinggir layar */
+            box-sizing: border-box;
+        }
+
+        /* Kotak Ucapan (Card) */
+        .card {
+            background-color: #161824; /* Warna kotak agak lebih terang dari bg utama */
+            padding: 40px 30px;
+            border-radius: 24px;
+            text-align: justify; /* Mengubah teks paragraf menjadi rata kanan-kiri agar rapi */
+            max-width: 480px; /* Diperlebar sedikit dari 420px agar proporsional dengan panjang teks */
+            width: 100%; /* Biar di HP bisa melebar fleksibel */
+            border: 1px solid #23263a;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+            box-sizing: border-box;
+            margin: auto;
+        }
+
+        /* Efek Bintang Glowing */
+        .sparkle {
+            font-size: 2.5rem;
+            color: #ffe600;
+            text-shadow: 0 0 15px rgba(255, 230, 0, 0.6);
+            animation: pulse 2s infinite ease-in-out;
+            text-align: center; /* Tetap menjaga ikon bintang di tengah */
+        }
+
+        h1 {
+            color: #ffffff;
+            font-size: 1.8rem;
+            font-weight: 600;
+            margin-top: 15px;
+            margin-bottom: 25px;
+            letter-spacing: -0.5px;
+            text-align: center; /* Tetap menjaga judul di tengah */
+        }
+
+        p {
+            font-size: 1rem;
+            line-height: 1.7;
+            color: #a0aec0; /* Warna abu-abu soft agar nyaman dibaca di layar gelap */
+            margin-bottom: 18px; /* Memberikan jarak antar paragraf */
+        }
+        
+        /* Menghapus margin bawah pada paragraf terakhir agar card simetris */
+        p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Animasi nafas/glowing pelan untuk bintang */
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.8; }
+            50% { transform: scale(1.1); opacity: 1; text-shadow: 0 0 25px rgba(255, 230, 0, 0.9); }
+        }
+
+        /* KODE KHUSUS HP (Media Query) */
+        @media (max-width: 480px) {
+            .card {
+                padding: 30px 20px; /* Jarak dalam kotak agak dikecilkan di HP biar pas */
+            }
+            h1 {
+                font-size: 1.5rem; /* Ukuran teks judul disesuaikan layar HP */
+            }
+            p {
+                font-size: 0.95rem; /* Ukuran teks paragraf disesuaikan layar HP */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- --- KODE HTML (KONTEN) --- -->
+    <div class="card">
+        <div class="sparkle">✨</div>
+        <h1>Terima kasih banyak, ya.</h1>
+        
+        <p>
+            Aku tiap hari sering sekali jalan-jalan pada malam hari, kayak aku berterimakasih dengan lampu jalan yang selalu menghalau gelap setiap aku berjalan. Aku sangat senang setiap aku berjalan selalu ada teman walaupun itu hanya cahaya, tapi aku merasa lebih berani untuk tetep berjalan.
+        </p>
+        <p>
+            Aku tapi terkadang aku khawatir dengan satu hal: akankah lampu jalan akan mati? Apakah nanti tidak ada yang menemani ku saat aku berjalan? Apakah lampu-lampu jalan yang sering ku lewati suka melihat ku berjalan?
+        </p>
+        <p>
+            Terkadang aku masih tidak tahu kapan lampu itu mati dan kapan lampu itu menyala. Aku harus tetap terjaga untuk memastikan kapan lampu itu mati, atau mungkin aku harus tidak sering jalan malam agar aku tidak peduli kapan lampu itu mati atau menyala.
+        </p>
+        <p>
+            Di pikiran ku hanya ada kekhawatiran soal lampu tersebut. Apakah ini alasan ku terakhir yang melihat dari jauh lampu itu sudah mati, walaupun aku tidak tahu kebenaran nya?
+        </p>
+        <p>
+            Kali ini aku akan tetap datang untuk langsung melihat lampu itu mati atau menyala, walaupun aku terkadang terkecoh ternyata ada beberapa faktor lampu itu mati dan itu bukan salah ku. Mungkin aku harus lebih tahu tentang lampu yang sering menemaniu saat aku berjalan.
+        </p>
+    </div>
+
+</body>
+</html>
